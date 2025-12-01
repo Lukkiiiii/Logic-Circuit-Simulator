@@ -1,0 +1,73 @@
+# ================================
+# PyCharm IDE files
+# ================================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ================================
+# Python virtual environments
+# ================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ================================
+# Python cache files
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ================================
+# Operating System files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+desktop.ini
+
+# ================================
+# Logs and databases
+# ================================
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+
+# ================================
+# Backup files
+# ================================
+*~
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
